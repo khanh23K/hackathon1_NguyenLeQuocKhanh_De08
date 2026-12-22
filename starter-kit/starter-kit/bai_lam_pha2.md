@@ -5,7 +5,7 @@
 - **Lớp:** cntt3
 - **Link repository:**https://github.com/khanh23K/hackathon1_NguyenLeQuocKhanh_De08
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**Gemini
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/BQDjCJZLZgah
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/kBbDIRkxyd9K
 
 ## 4.6. Đơn giặt rời hàng chờ
 
