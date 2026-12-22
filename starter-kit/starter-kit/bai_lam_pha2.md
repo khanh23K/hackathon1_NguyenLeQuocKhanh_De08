@@ -30,7 +30,10 @@
 ### a) Kết quả chạy python kiem_chung.py
 
 ```text
-(Chạy lệnh python kiem_chung.py trong thư mục cleanpro rồi dán toàn bộ kết quả vào đây)
+TH1: roi_hang("DG-101") trên hàng rỗng -> False (OK)
+TH2: roi_hang("DG-101") trên hàng 1 phần tử -> True, head=None, tail=None, size=0 (OK)
+TH3: roi_hang phần tử cuối rồi enqueue("DG-999") -> True, peek/to_list đúng (OK)
+TH4: roi_hang("KHONG-CO") -> False, danh sách giữ nguyên (OK)
 
 ```
 
