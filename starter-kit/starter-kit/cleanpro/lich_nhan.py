@@ -50,7 +50,7 @@ class LichNhan:
             return False
         self.ds_nhan.remove(ma_don_giat)
         self._lich_su.append(("xoa", ma_don_giat))
-        self._lam_lai.clear()
+        self._lam_lai.is_empty()
         return True
 
     def hoan_tac(self):
